@@ -47,6 +47,7 @@ body:has(.project-overlay:target) {
 }
 
 .asubtlelink:hover {
+  color: var(--color-brain-grey-500);
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-decoration-color: var(--color-orange-400);
