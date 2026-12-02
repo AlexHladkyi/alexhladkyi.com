@@ -30,12 +30,14 @@
     <script defer src="https://cloud.umami.is/script.js" data-website-id="d03c9f7f-0ae9-4567-994f-d8f77dba2413" data-performance="true"></script>
 </head>
 
-<body class="pt-24 pb-24 max-sm:px-4 px-8">
+<body class="pt-4 sm:pt-3">
 
-    <!-- The Cube -->
+    <header class="px-4 sm:px-5 pb-16 sm:pb-24 flex items-center justify-between gap-2">
 
-    <header class="py-4 px-2 sm:px-3 flex items-center">
-        <a href="/" class="flex cube-prep cube-reset size-16 -ml-4 rounded-lg hover:bg-brain-grey-100">
+        <!-- CubeAH -->
+
+        <a href="/" class="cube-prep cube-reset flex items-center gap-4 h-16 px-4 -ml-2 rounded-lg group">
+
             <div class="cube-setup setup-anim m-auto">
                 <div class="cube">
                     <div class="faces face-top"></div>
@@ -46,12 +48,43 @@
                     <div class="faces face-bottom"></div>
                 </div>
             </div>
+
+            <div class="alink text-xl md:text-base leading-none md:leading-tight tracking-tight font-normal shrink-0 pr-2">Alex <span class="max-sm:hidden">Hladkyi</span><span class="sm:hidden">H.</span></div>
+
         </a>
+
+        <!-- Header contacts -->
+
+        <div class="flex items-center gap-6 justify-end reveal-scndr">
+            <div class="flex items-center gap-2 justify-end">
+                <a class="h-10 md:h-8 max-md:w-12 flex items-center justify-items-center rounded-lg bg-brain-grey-900 hover:bg-orange-500 text-white font-medium text-base" href="mailto:mail@alexhladkyi.com" title="Send email to mail@alexhladkyi.com">
+                    <div class="flex m-auto items-center gap-2 md:pl-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0, 0.5)"><path d="M2.00657 6.5C1.99998 6.63566 1.99999 6.78723 2 6.94857V16.5372C1.99998 16.7547 1.99997 16.9545 2.01612 17.1215C2.03353 17.3015 2.0734 17.4984 2.19074 17.693C2.35852 17.9711 2.62624 18.1972 2.95552 18.3389C3.18583 18.438 3.419 18.4717 3.63213 18.4864C3.82982 18.5 4.06629 18.5 4.32377 18.5H19.6762C19.9337 18.5 20.1702 18.5 20.3679 18.4864C20.581 18.4717 20.8142 18.438 21.0445 18.3389C21.3738 18.1972 21.6415 17.9711 21.8093 17.693C21.9266 17.4984 21.9665 17.3015 21.9839 17.1215C22 16.9545 22 16.7547 22 16.5372V6.94864C22 6.78728 22 6.63569 21.9934 6.5L13.1082 12.6403C12.4635 13.0858 11.5365 13.0858 10.8918 12.6403L2.00657 6.5Z" fill="currentColor"/><path d="M21.5 5.32654C21.4057 5.2634 21.3034 5.2081 21.1944 5.16179C20.9603 5.06226 20.7232 5.02844 20.5066 5.01367C20.3056 4.99998 20.0653 4.99998 19.8035 5H4.19653C3.93482 4.99998 3.69435 4.99998 3.49341 5.01367C3.27675 5.02844 3.03971 5.06226 2.80558 5.16179C2.69665 5.2081 2.59434 5.2634 2.5 5.32654L11.8391 11.702C11.9327 11.766 12.0673 11.766 12.1609 11.702L21.5 5.32654Z" fill="currentColor"/></g></svg>
+                        <p class="max-md:hidden mr-4 btn-text-trim my-auto text-sm">Email me</p>
+                    </div>
+                </a>
+                <a class="h-10 w-12 md:h-8 md:w-10 flex items-center justify-items-center rounded-lg bg-brain-grey-100 hover:bg-green-600 text-shadow-brain-grey-900 hover:text-white text-base" href="https://wa.me/message/VFDWAVS2SCIDJ1" title="Message Alex on WhatsApp">
+                    <div class="inline-flex m-auto items-center gap-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.149 2C14.7047 2.01525 17.1562 3.0175 18.9908 4.79688C20.8253 6.57631 21.9014 8.99572 21.9947 11.5498C22.0432 12.8574 21.8327 14.1621 21.3746 15.3877C20.9165 16.6131 20.2199 17.7355 19.3258 18.6904C18.4314 19.6455 17.3566 20.4146 16.1637 20.9522C14.9707 21.4897 13.6826 21.7859 12.3746 21.8232H12.0914C10.6045 21.8236 9.13595 21.4892 7.7955 20.8457L2.608 22H2.59335C2.58249 21.9999 2.57099 21.9977 2.56112 21.9932C2.55136 21.9886 2.5428 21.9818 2.53573 21.9736C2.52863 21.9655 2.52322 21.9557 2.5201 21.9453C2.51704 21.935 2.51576 21.9237 2.51717 21.9131L3.39413 16.668C2.56877 15.1578 2.15081 13.459 2.18124 11.7383C2.21173 10.0174 2.68946 8.33361 3.56796 6.85352C4.44639 5.37355 5.6951 4.14789 7.191 3.29688C8.68704 2.44588 10.379 1.99876 12.1002 2H12.149ZM8.55428 7.13281C8.46338 7.1437 8.37456 7.16865 8.29061 7.20606C8.17873 7.25595 8.07735 7.32747 7.99374 7.41699C7.75751 7.65925 7.09741 8.24251 7.05917 9.4668C7.02099 10.6905 7.87539 11.9014 7.99569 12.0723C8.11532 12.2421 9.63151 14.8874 12.1285 15.96C13.5961 16.5922 14.2397 16.7002 14.6568 16.7002C14.8286 16.7002 14.9587 16.6829 15.0943 16.6748C15.5519 16.6464 16.5839 16.1177 16.8092 15.543C17.0344 14.968 17.0492 14.4648 16.9898 14.3643C16.9305 14.2637 16.7673 14.1912 16.5221 14.0625C16.2761 13.9334 15.0734 13.2906 14.8473 13.2002C14.7636 13.1613 14.6736 13.1377 14.5816 13.1309C14.5216 13.134 14.4624 13.1518 14.4107 13.1826C14.3592 13.2134 14.316 13.2564 14.2848 13.3076C14.0838 13.5579 13.6222 14.1019 13.4674 14.2588C13.4336 14.2977 13.3919 14.3287 13.3453 14.3506C13.2986 14.3724 13.2475 14.3848 13.1959 14.3857C13.1009 14.3815 13.0077 14.3566 12.9234 14.3125C12.1946 14.003 11.5302 13.5589 10.9644 13.0049C10.4359 12.4839 9.98706 11.8878 9.63339 11.2354C9.49672 10.982 9.63372 10.851 9.75839 10.7324C9.88294 10.6138 10.0166 10.4503 10.1451 10.3086C10.2507 10.1875 10.339 10.0519 10.4068 9.90625C10.4418 9.83876 10.4588 9.76351 10.4576 9.6875C10.4564 9.6113 10.4363 9.5362 10.399 9.46973C10.3392 9.34129 9.89702 8.09811 9.68905 7.59864C9.52025 7.17157 9.31904 7.15662 9.14315 7.14356C8.99846 7.13351 8.83241 7.12905 8.66659 7.12403H8.6451L8.55428 7.13281Z" fill="currentColor"/></svg>
+                    </div>
+                </a>
+                <a class="h-10 w-12 md:h-8 md:w-10 flex items-center justify-items-center rounded-lg bg-brain-grey-100 hover:bg-sky-600 text-shadow-brain-grey-900 hover:text-white text-base" href="http://t.me/Balsalmo" title="Message Alex on Telegram">
+                    <div class="inline-flex m-auto items-center gap-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 1.5C17.799 1.5 22.5 6.20101 22.5 12C22.5 17.799 17.799 22.5 12 22.5C6.20101 22.5 1.5 17.799 1.5 12C1.5 6.20101 6.20101 1.5 12 1.5ZM16.541 6.91309C16.0903 6.9211 15.3999 7.16069 12.0742 8.53906C10.9108 9.02176 8.58397 10.0207 5.09375 11.5361C4.52706 11.7607 4.22937 11.9806 4.20312 12.1953C4.15075 12.6079 4.7479 12.7366 5.49609 12.9795C6.10754 13.1774 6.92996 13.4087 7.35645 13.418C7.74551 13.4263 8.1783 13.2675 8.65527 12.9404C11.9168 10.747 13.598 9.63744 13.7051 9.61328C13.7799 9.59651 13.883 9.57561 13.9521 9.6377C14.0232 9.6996 14.0153 9.81713 14.0078 9.84863C13.948 10.1018 10.8903 12.8738 10.7109 13.0596C10.0376 13.7568 9.27062 14.1838 10.4521 14.96C11.4752 15.6316 12.0702 16.0607 13.123 16.749C13.7964 17.1889 14.3247 17.7102 15.0205 17.6465C15.3402 17.617 15.6715 17.3176 15.8379 16.4238C16.2344 14.3105 17.0138 9.73153 17.1934 7.84473C17.2101 7.67954 17.1898 7.46785 17.1748 7.375C17.158 7.28216 17.1245 7.14959 17.0049 7.05176C16.861 6.93569 16.6402 6.91144 16.541 6.91309Z" fill="currentColor"/></svg>
+                    </div>
+                </a>
+            </div>
+            <div class="max-sm:hidden flex flex-col items-end justify-center text-sm leading-none">
+                <p><span class="opacity-50">Lviv, Ukraine</span><img class="inline flag" src="/assets/icons/icon-ua.svg"></p>
+                <p id="ah-time" class="opacity-50"> </p>
+            </div>
+        </div>
+
     </header>
 
     <main>
 
-        <section class="pt-16 pb-24 w-full sm:px-2">
+        <section class="px-4 sm:px-6 pb-20 sm:pb-40">
             <div class="max-w-2xl">
                 <h1 class="text-4xl leading-snug md:leading-tight tracking-tight mb-12 font-extrabold">404.</h1>
                 <p class="text-lg leading-normal mb-24 text-pretty">Oops… The page you’re looking for is missing.</p>
@@ -68,9 +101,9 @@
                                 <li class="pl-3"><a class="alink" href="/work/usc-spirit.html#station">USC Spirit Station</a></li>
                                 <li class="pl-3"><a class="alink" href="/work/usc-spirit.html#owner">USC Spirit Owner</a></li>
                                 <li class="pl-3"><a class="alink" href="/work/usc-spirit.html#driver">USC Spirit Driver</a></li>
-                                <li class="pl-3"><a class="alink" href="/work/appsuite.html#ccp7">Appsuite Customer Care Portal 7</a></li>
-                                <li class="pl-3"><a class="alink" href="/work/appsuite.html#wa21">Appsuite Web App 2.1</a></li>
-                                <li class="pl-3"><a class="alink" href="/work/appsuite.html#pap">Appsuite Partner Portal</a></li>
+                                <li class="pl-3"><a class="alink" href="/work/appsuite-ccp7.html">Appsuite Customer Care Portal 7</a></li>
+                                <li class="pl-3"><a class="alink" href="/work/appsuite-storefront21.html">Appsuite Web App 2.1</a></li>
+                                <li class="pl-3"><a class="alink" href="/work/appsuite-partner-portal.html">Appsuite Partner Portal</a></li>
                                 <li class="pl-3"><a class="alink" href="/work/lawlink.html">LawLink Mobile</a></li>
                                 <li class="pl-3"><a class="alink" href="/index.html#spiral">Spiral Task Manager</a></li>
                                 <li class="pl-3"><a class="alink" href="/index.html#aod">Attorneys on Demand</a></li>
@@ -84,7 +117,7 @@
 
                 <div class="flex items-center gap-2">
                     <a href="/">
-                        <div class="inline-flex items-center rounded-lg gap-2 pt-2 pr-6 pb-2 pl-4 bg-brain-grey-100 hover:bg-orange-500 text-shadow-brain-grey-900 hover:text-white font-medium text-lg">
+                        <div class="inline-flex items-center rounded-lg gap-2 pt-2 pr-6 pb-2 pl-4 bg-brain-grey-100 hover:bg-orange-500 text-shadow-brain-grey-900 hover:text-white font-semibold text-lg">
                             <svg class="rotate-180" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0, -1)"><path d="M12 6L18 12L12 18" stroke="currentColor" stroke-width="2" stroke-linecap="square"/><path d="M17 12L6 12" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></g></svg>
                             <p>Homepage</p>
                         </div>

@@ -1,14 +1,14 @@
-//v2
+//v2.1
 
 (function () {
   var TIME_ZONE = "Europe/Kyiv"; // IANA
   var SHOW_SECONDS = false;
 
-  // ID or class lookup
+  // ID, class lookup
   var targets = document.querySelectorAll(".ah-time, #ah-time");
   if (!targets.length) return;
 
-  // Hide all if browser doesn't know the time zone
+  // Hide if browser doesn't know the time zone
   try {
     new Intl.DateTimeFormat("en-US", { timeZone: TIME_ZONE });
   } catch (e) {
@@ -50,7 +50,7 @@
     return c;
   }
 
-  // Build one instance per element:
+  // Instance per element
   // hour : minute [: second] [ AM/PM] (UTC±x)
   var instances = Array.prototype.map.call(targets, function (el) {
     var colons = [];
@@ -85,7 +85,7 @@
   function tick() {
     var now = new Date();
 
-    // Format once, share across all instances
+    // Share format across instances
     var hour = "", minute = "", second = "", period = "";
     timeFmt.formatToParts(now).forEach(function (x) {
       if (x.type === "hour") hour = x.value;
