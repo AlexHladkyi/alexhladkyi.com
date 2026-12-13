@@ -257,6 +257,8 @@ img.flag {
   border-bottom: 1px solid magenta;
 }
 
+/* Timezone clock */
+
 .clock {
 	text-decoration: none;
 	position: relative;
