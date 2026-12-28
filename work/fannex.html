@@ -99,8 +99,10 @@
         <div class="mb-12 show-view">
             <p class="font-semibold">Alex Hladkyi</p>
             <p class="mb-5 opacity-50">Product Designer / UX + UI + Interaction</p>
-            <p><span class="opacity-50">Based in Lviv, Ukraine</span><img class="inline flag max-sm:scale-125" src="/assets/icons/icon-ua.svg"></p>
-            <p id="ah-time" class="mb-5 opacity-50"></p>
+            <a href="#timezone-footer" class="inline-block leading-tight group">
+                <p><span class="opacity-50">Based in Lviv, Ukraine</span><img class="inline flag max-sm:scale-125" src="/assets/icons/icon-ua.svg"></p>
+                <p id="ah-time" class="inline-block mb-5 opacity-50 border-b border-dashed border-brain-grey-500 group-hover:opacity-100 group-hover:border-orange-500 group-hover:text-orange-500">__:__ (UTC__)</p>
+            </a>
             <div class="mb-5"><a class="alink" href="mailto:mail@alexhladkyi.com">mail@alexhladkyi.com</a></div>
             <div class="flex flex-wrap gap-3 mb-5">
                 <a class="alink" href="https://wa.me/message/VFDWAVS2SCIDJ1">WhatsApp</a>
@@ -113,6 +115,42 @@
             <p>© 2013 … 2026</p>
         </div>
     </footer>
+
+    <!-- Timezones widget -->
+
+    <dialog class="tz-overlay bg-brain-grey-50/97 fixed inset-0 z-10 box-border" aria-label="Timezone Checker">
+        <div class="mx-auto flex size-full max-w-300 items-center justify-center lg:items-start lg:justify-end tz-position lg:pl-20 lg:pr-10 lg:pt-20 lg:pb-32">
+            <div id="tz-widget" class="pass-id tz-root relative flex w-80 max-w-full flex-col items-center gap-6">
+                <div class="show-view box-border flex w-full items-center justify-between gap-2 px-3">
+                    <div class="text-2xl font-light opacity-50">You &amp; Alex In Time</div>
+                    <button type="button" class="tz-button tz-close" aria-label="Close">Close</button>
+                </div>
+                <div class="flex w-full flex-col text-base leading-none tabular-nums px-1">
+                    <div class="tz-readout box-border flex w-full items-center justify-center gap-x-1 rounded-md px-2 py-0.5"><div class="tz-name text-base w-full leading-none"></div><div class="tz-time text-base font-semibold leading-none tabular-nums"></div><div class="tz-date text-base w-full text-right opacity-50 leading-none"></div></div>
+                    <div class="tz-readout box-border flex w-full items-center justify-center gap-x-1 rounded-md px-2 py-0.5"><div class="tz-name text-base w-full leading-none"></div><div class="tz-time text-base font-semibold leading-none tabular-nums"></div><div class="tz-date text-base w-full text-right opacity-50 leading-none"></div></div>
+                </div>
+                <div class="tz-dial-box relative aspect-square">
+                    <img class="pointer-events-none absolute inset-0 size-full" src="/assets/img/tz-dial-bg.svg" alt="">
+                    <img class="pointer-events-none absolute inset-0 size-full" src="/assets/img/tz-dial-indicators.svg" alt="">
+                    <svg class="tz-dial relative block size-full" viewBox="0 0 400 400" role="img" aria-label="24-hour dial">
+                    <circle class="tz-arc tz-ring" cx="200" cy="200"></circle>
+                    <circle class="tz-ghost tz-ring" cx="200" cy="200"></circle>
+                    <g class="tz-dots"></g>
+                    </svg>
+                    <div class="tz-hand"><div class="tz-hand-line"></div><div class="tz-hand-label"></div><div class="tz-hand-line"></div></div>
+                    <div class="tz-hand"><div class="tz-hand-line"></div><div class="tz-hand-label"></div><div class="tz-hand-line"></div></div>
+                    <div class="tz-hub"></div>
+                </div>
+                <div class="flex h-9.5 w-full items-center justify-center gap-3 px-3">
+                    <div class="tz-hint text-center text-base leading-4.5 opacity-50">Drag the dial or scroll anywhere<br>to shift time</div>
+                    <div class="tz-shift-label text-base font-semibold leading-none tabular-nums"></div>
+                    <button type="button" class="tz-button tz-reset" aria-label="Reset time">Reset</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="/assets/js/tz-widget.js"></script>
 
 </body>
 

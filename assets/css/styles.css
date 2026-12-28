@@ -289,3 +289,115 @@ img.flag {
 		margin-left: -51%;
 	}
 }
+
+/* Timezones widget */
+
+:root { --hand-gap: 14px; }
+
+.tz-overlay {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+}
+.tz-overlay:not([open]), .tz-overlay [hidden] { display: none; }
+.tz-overlay::backdrop { background: transparent; }
+.tz-overlay {
+  --tz-color-accent: #ffd500;
+  --tz-color-highlight: #f7e794;    /* digital readout row highlight */
+  --tz-color-hand: #ffffff;
+
+  --tz-arc-width: 6px;
+  --tz-dot-size: 8px;
+  --tz-dot-distance: 4px;           /* from the dial */
+  --tz-dot-spacing: 3px;
+}
+.tz-root { color: var(--color-brain-grey-900); }
+.tz-dial-box { width: min(calc(100vh - 274px), 100%); }
+.tz-difference { opacity: 0.4; font-weight: 300; }
+.tz-dial {
+  overflow: visible;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.tz-dial:active { cursor: grabbing; }
+.tz-ring {
+  fill: none;
+  stroke: var(--tz-color-accent);
+}
+.tz-button {
+  height: 32px;
+  padding: 0 12px;
+  border: 0;
+  background: var(--color-brain-grey-100);
+  color: var(--color-blue-500);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--text-sm);
+  line-height: 100%;
+  cursor: default;
+  border: 0.5px solid var(--color-brain-grey-50);
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.05), inset -1px -1px 0px rgba(0, 0, 0, 0.1), inset 1px 1px 0px rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-md);
+}
+.tz-button:hover {
+  border: 0.5px solid var(--color-brain-grey-200);
+}
+.tz-button:active {
+  transform: translateY(1px) translateX(1px);
+  background: var(--color-brain-grey-150);
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.05), inset -1px -1px 0px rgba(0, 0, 0, 0.1), inset 1px 1px 0px rgba(255, 255, 255, 0.25);
+}
+.tz-hand {
+  height: max(60px, calc(50% - var(--hand-gap)));
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  width: 16px;
+  margin-left: -8px;
+  transform-origin: 50% 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+}
+.tz-hand-line {
+  flex: 1 1 0;
+  min-height: 8px;
+  width: 1.5px;
+  background: currentColor;
+}
+.tz-hand-label {
+  flex: none;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 100%;
+  font-family: 'Avenir Next Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif-condensed, sans-serif;
+}
+.tz-hub {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  box-sizing: border-box;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  border: 1.5px solid var(--tz-color-hand);
+  border-radius: 50%;
+  background: var(--color-brain-grey-900);
+  pointer-events: none;
+}
+.tz-turn-dot {
+  fill: #f2ca00;
+  animation: tz-turn-dot-delay 1ms linear 100ms backwards;
+}
+@keyframes tz-turn-dot-delay { from { opacity: 0; } to { opacity: 0; } }
+
+html:has(.tz-overlay[open]) { overflow: hidden; }
