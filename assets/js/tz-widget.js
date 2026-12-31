@@ -1,9 +1,8 @@
 // Time zone overlay widget.
 
-// Settings that were in the Tweaks panel. Colors, sizes and gaps are in styles/widget.css.
 const CONFIGURATION = Object.freeze({
-  primaryHand: 'You',                  // 'You' or 'Alex'
-  alexTimeZone: 'Europe/Kyiv',           // IANA time zone name
+  primaryHand: 'You',                   // 'You' or 'Alex'
+  alexTimeZone: 'Europe/Kyiv',          // IANA time zone name
   soundInterval: 50,                    // ms between hour sounds, 0 to 100
   scrollSmoothing: 50,                  // ms, 0 to 150
   soundUrl: '/assets/sfx/tz-sfx.wav'    // Tick sfx

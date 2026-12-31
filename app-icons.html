@@ -235,7 +235,7 @@
         <div class="mx-auto flex size-full max-w-300 items-center justify-center lg:items-start lg:justify-end tz-position lg:pl-20 lg:pr-10 lg:pt-20 lg:pb-32">
             <div id="tz-widget" class="pass-id tz-root relative flex w-80 max-w-full flex-col items-center gap-6">
                 <div class="show-view box-border flex w-full items-center justify-between gap-2 px-3">
-                    <div class="text-2xl font-light opacity-50">You &amp; Alex In Time</div>
+                    <div class="text-2xl font-light opacity-50 cursor-default">You &amp; Alex In Time</div>
                     <button type="button" class="tz-button tz-close" aria-label="Close">Close</button>
                 </div>
                 <div class="flex w-full flex-col text-base leading-none tabular-nums px-1">
@@ -250,13 +250,15 @@
                     <circle class="tz-ghost tz-ring" cx="200" cy="200"></circle>
                     <g class="tz-dots"></g>
                     </svg>
-                    <div class="tz-hand"><div class="tz-hand-line"></div><div class="tz-hand-label"></div><div class="tz-hand-line"></div></div>
-                    <div class="tz-hand"><div class="tz-hand-line"></div><div class="tz-hand-label"></div><div class="tz-hand-line"></div></div>
-                    <div class="tz-hub"></div>
+                    <div class="tz-handshub-shadow">
+                        <div class="tz-hand"><div class="tz-hand-line"></div><div class="tz-hand-label"></div><div class="tz-hand-line"></div></div>
+                        <div class="tz-hand"><div class="tz-hand-line"></div><div class="tz-hand-label"></div><div class="tz-hand-line"></div></div>
+                        <div class="tz-hub"></div>
+                    </div>
                 </div>
                 <div class="flex h-9.5 w-full items-center justify-center gap-3 px-3">
-                    <div class="tz-hint text-center text-base leading-4.5 opacity-50">Drag the dial or scroll anywhere<br>to shift time</div>
-                    <div class="tz-shift-label text-base font-semibold leading-none tabular-nums"></div>
+                    <div class="tz-hint text-center text-base leading-4.5 opacity-50 cursor-default">Drag the dial or scroll anywhere<br>to shift time</div>
+                    <div class="tz-shift-label text-base font-semibold leading-none tabular-nums cursor-default"></div>
                     <button type="button" class="tz-button tz-reset" aria-label="Reset time">Reset</button>
                 </div>
             </div>
