@@ -1,11 +1,11 @@
-// Time zone overlay widget.
+// Timezone widget
 
 const CONFIGURATION = Object.freeze({
-  primaryHand: 'You',                   // 'You' or 'Alex'
-  alexTimeZone: 'Europe/Kyiv',          // IANA time zone name
-  soundInterval: 50,                    // ms between hour sounds, 0 to 100
-  scrollSmoothing: 50,                  // ms, 0 to 150
-  soundUrl: '/assets/sfx/tz-sfx.wav'    // Tick sfx
+  primaryHand: 'You',                     // 'You' or 'Alex'
+  alexTimeZone: 'Europe/Kyiv',            // IANA time zone name
+  scrollSmoothing: 50,                    // ms, 0 to 150
+  soundInterval: 50,                      // ms between hour sounds, 0 to 100
+  soundUrl: '/assets/sfx/tz-sfx.wav',     // Tick sfx
 });
 
 const byClass = (root, name) => root.querySelector('.' + name);

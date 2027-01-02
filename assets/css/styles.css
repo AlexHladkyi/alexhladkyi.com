@@ -257,6 +257,21 @@ img.flag {
   border-bottom: 1px solid magenta;
 }
 
+.contact-btn {
+  border: 0.5px solid var(--color-brain-grey-200);
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.05), inset -1px -1px 0px rgba(0, 0, 0, 0.1), inset 1px 1px 0px rgba(255, 255, 255, 0.25);
+}
+
+.contact-btn:hover {
+  border: 0.5px solid var(--color-brain-grey-400);
+}
+
+.contact-btn:active {
+  transform: translateY(1px) translateX(1px);
+  border: 0.5px solid var(--color-brain-grey-200);
+  box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.05), inset -1px -1px 0px rgba(0, 0, 0, 0.0), inset 1px 1px 0px rgba(255, 255, 255, 0.1);
+}
+
 /* Timezone clock */
 
 .clock {
